@@ -11,6 +11,14 @@
 
 [Explica qué es PrediZone y para qué sirve.]
 
+## 📸 Capturas de pantalla
+
+<p align="center">
+  <img src="images/logo.png" width="250" alt="Captura 1">
+  <img src="images/logo.png" width="250" alt="Captura 2">
+  <img src="images/logo.png" width="250" alt="Captura 3">
+</p>
+
 ## 🎯 Objetivo
 
 [¿Qué problema resuelve? ¿A quién va dirigida?]
