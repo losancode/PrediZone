@@ -43,7 +43,7 @@
 - **Datos recopilados:** [Indicar datos]
 - **Publicidad:** [Sí / No]
 - **Compras integradas:** [Sí / No]
-- **Política de privacidad:** [Enlace]
+- **Política de privacidad:** [Consultar política de privacidad](https://losancode.github.io/privacidad-predizone.html)
 
 ## 📥 Descargar la aplicación
 
