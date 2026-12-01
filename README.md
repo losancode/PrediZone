@@ -1,6 +1,10 @@
 
 # PrediZone
 
+<p align="center">
+  <img src="images/logo.png" alt="Logotipo de PrediZone" width="200">
+</p>
+
 > [Eslogan o frase que describa la aplicación]
 
 ## 📱 Sobre la aplicación
